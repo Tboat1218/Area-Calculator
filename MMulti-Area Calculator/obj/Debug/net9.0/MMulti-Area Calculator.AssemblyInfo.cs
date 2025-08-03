@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MMulti-Area Calculator")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4f3e04d8ae4c3e9b6966fecc4109cc9dd5b79492")]
 [assembly: System.Reflection.AssemblyProductAttribute("MMulti-Area Calculator")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MMulti-Area Calculator")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
